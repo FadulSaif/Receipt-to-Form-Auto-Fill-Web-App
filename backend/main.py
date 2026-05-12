@@ -98,7 +98,7 @@ def get_receipts():
             results.append({
                 "id": row["id"],
                 "merchant_name": row["merchant_name"],
-                "receipt_date": str(row["receipt_date"]) if row["receipt_date"] else None,
+                "receipt_date": str(row["receipt_date"]) if row["receipt_date"] else "",
                 "total_amount": float(row["total_amount"]),
                 "currency": row["currency"],
                 "image_name": row["image_name"],

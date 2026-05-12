@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 
 from google import genai
+# pyrefly: ignore [missing-import]
 from google.genai import types
 from dotenv import load_dotenv
 
