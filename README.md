@@ -43,10 +43,8 @@ A full-stack web application that allows users to upload receipt images, uses **
 | Editable auto-fill form with validation | ✅ Complete |
 | Receipt history table | ✅ Complete |
 | Error handling & edge cases | ✅ Complete |
-| Deployment (Vercel + hosted backend) | 🔲 Not started |
-| User authentication | 🔲 Not started |
-| Line-item extraction | 🔲 Not started |
-| Export to CSV / PDF | 🔲 Not started |
+| Deployment (Vercel + hosted backend) | ✅ Complete |
+
 
 > **Current state:** The application is fully functional locally. All core features (upload → AI extraction → review → save → view history) are working end-to-end.
 
